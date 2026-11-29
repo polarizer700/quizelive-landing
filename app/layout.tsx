@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import "@fontsource-variable/outfit";
 import "@fontsource/space-mono";
 
+import { AnalyticsTracker } from "@shared/analytics/analytics-tracker";
 import { site } from "@shared/config";
 import { CookieBanner } from "@widgets/cookie-banner";
 
@@ -38,6 +39,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
     <html lang={locale}>
       <body id="top">
         {children}
+        <AnalyticsTracker />
         <CookieBanner />
       </body>
     </html>
