@@ -467,6 +467,87 @@ h3,
   box-shadow: 4px 4px 0 var(--ink);
 }
 
+.catalog-page {
+  width: min(var(--content), calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.catalog-page h1 {
+  max-width: 13ch;
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+}
+
+.catalog-grid {
+  display: grid;
+  gap: 1.2rem;
+  margin-top: 2rem;
+}
+
+.game-card {
+  display: grid;
+  gap: 1rem;
+  padding: 1.4rem;
+  border: 3px solid var(--ink);
+  background: #fff;
+  box-shadow: 7px 7px 0 var(--ink);
+}
+
+.game-card h2 {
+  margin: 0.4rem 0 0.7rem;
+  font-size: 1.55rem;
+  line-height: 1.1;
+}
+
+.game-card > div:first-child > p:last-child {
+  color: var(--muted);
+}
+
+.game-type,
+.game-meta {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.game-type {
+  color: var(--cobalt);
+}
+
+.game-purchase {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1rem;
+  border-top: 2px solid var(--ink);
+}
+
+.catalog-success,
+.catalog-error {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 3px solid var(--ink);
+  font-weight: 700;
+}
+
+.catalog-success {
+  background: var(--mint);
+}
+
+.catalog-error {
+  background: var(--pink);
+}
+
+.catalog-terms {
+  max-width: 46rem;
+  margin-top: 2rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .legal-page {
   width: min(720px, calc(100% - 2rem));
   margin: 0 auto;
@@ -599,6 +680,10 @@ a:focus-visible {
 
   .steps {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 

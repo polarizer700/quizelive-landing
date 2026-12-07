@@ -4,6 +4,7 @@ export const operator = {
   termsUrl: "/terms",
   cookiesUrl: "/cookies",
   pricingUrl: "/pricing",
+  gamesUrl: "/games",
   contactsUrl: "/contacts",
   refundsUrl: "/refunds",
   legalName: "Самозанятый Ефимов Владимир Геннадьевич",

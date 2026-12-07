@@ -9,13 +9,16 @@ export async function SiteHeader() {
 
   return (
     <header className="site-header">
-      <a className="brand" href="#top">
+      <a className="brand" href="/#top">
         <span className="brand-mark">{brand("mark")}</span>
         <span className="brand-name">{brand("name")}</span>
       </a>
       <nav className="site-nav" aria-label={header("how")}>
-        <a className="nav-link" href="#how">
+        <a className="nav-link" href="/#how">
           {header("how")}
+        </a>
+        <a className="nav-link" href={operator.gamesUrl}>
+          {header("games")}
         </a>
         <a className="nav-link" href={operator.pricingUrl}>
           {header("pricing")}

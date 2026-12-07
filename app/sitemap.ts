@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     ...[
+      operator.gamesUrl,
       operator.pricingUrl,
       operator.contactsUrl,
       operator.refundsUrl,

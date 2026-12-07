@@ -16,6 +16,7 @@ export function LegalPage({ title, children }: { title: string; children: ReactN
       </p>
       <div className="legal-body">{children}</div>
       <nav className="legal-links" aria-label="Информация и документы">
+        <Link href={operator.gamesUrl}>Игры</Link>
         <Link href={operator.pricingUrl}>Тарифы</Link>
         <Link href={operator.contactsUrl}>Контакты и реквизиты</Link>
         <Link href={operator.refundsUrl}>Оплата и возврат</Link>
