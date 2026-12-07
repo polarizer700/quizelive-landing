@@ -11,16 +11,19 @@ export function LegalPage({ title, children }: { title: string; children: ReactN
       </p>
       <h1>{title}</h1>
       <p className="legal-meta">
-        Черновик для вычитки. Оператор: {operator.legalName}, ИНН {operator.inn}, адрес {operator.address}, почта{" "}
+        Оператор: {operator.legalName}, ИНН {operator.inn}, почта{" "}
         <a href={`mailto:${operator.email}`}>{operator.email}</a>.
       </p>
       <div className="legal-body">{children}</div>
-      <p className="legal-links">
+      <nav className="legal-links" aria-label="Информация и документы">
+        <Link href={operator.pricingUrl}>Тарифы</Link>
+        <Link href={operator.contactsUrl}>Контакты и реквизиты</Link>
+        <Link href={operator.refundsUrl}>Оплата и возврат</Link>
+        <Link href={operator.termsUrl}>Оферта</Link>
         <Link href={operator.privacyUrl}>Политика</Link>
-        <Link href={operator.termsUrl}>Соглашение</Link>
         <Link href={operator.cookiesUrl}>Cookie</Link>
         <span className="age-mark">{operator.ageMark}</span>
-      </p>
+      </nav>
     </main>
   );
 }

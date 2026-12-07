@@ -3,9 +3,10 @@ export const operator = {
   privacyUrl: "/privacy",
   termsUrl: "/terms",
   cookiesUrl: "/cookies",
-  // Заполните перед публикацией уведомления в Роскомнадзор.
-  legalName: "[укажите ФИО или наименование оператора]",
-  inn: "[укажите ИНН]",
-  address: "[укажите адрес]",
+  pricingUrl: "/pricing",
+  contactsUrl: "/contacts",
+  refundsUrl: "/refunds",
+  legalName: "Самозанятый Ефимов Владимир Геннадьевич",
+  inn: "775104269320",
   email: "admin@quizlive.ru",
 };

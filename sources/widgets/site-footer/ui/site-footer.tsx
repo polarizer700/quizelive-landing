@@ -12,8 +12,11 @@ export async function SiteFooter() {
       <p className="brand-mark">{brand("mark")}</p>
       <p>{footer("note")}</p>
       <nav className="footer-legal" aria-label="Документы">
+        <Link href={operator.pricingUrl}>Тарифы</Link>
+        <Link href={operator.contactsUrl}>Контакты и реквизиты</Link>
+        <Link href={operator.refundsUrl}>Оплата и возврат</Link>
+        <Link href={operator.termsUrl}>Оферта</Link>
         <Link href={operator.privacyUrl}>{footer("privacy")}</Link>
-        <Link href={operator.termsUrl}>{footer("terms")}</Link>
         <Link href={operator.cookiesUrl}>{footer("cookies")}</Link>
         <span className="age-mark">{operator.ageMark}</span>
       </nav>

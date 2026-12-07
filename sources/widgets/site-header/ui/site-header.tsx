@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 
-import { site } from "@shared/config";
+import { operator, site } from "@shared/config";
 import { ButtonLink } from "@shared/ui";
 
 export async function SiteHeader() {
@@ -16,6 +16,9 @@ export async function SiteHeader() {
       <nav className="site-nav" aria-label={header("how")}>
         <a className="nav-link" href="#how">
           {header("how")}
+        </a>
+        <a className="nav-link" href={operator.pricingUrl}>
+          {header("pricing")}
         </a>
         <a className="nav-link" href={site.adminUrl}>
           {header("login")}
